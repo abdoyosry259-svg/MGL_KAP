@@ -1,0 +1,27 @@
+{
+  "name": "MGL | KAP Trees & Nursery Cockpit v10",
+  "short_name": "KAP Trees",
+  "description": "منظومة الأشجار والمشتل المتكاملة — 28 شاشة أوفلاين متطابقة مع إكسل v49",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f0fdf4",
+  "theme_color": "#065f46",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
